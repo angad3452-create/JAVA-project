@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Startup Details</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<div class="layout">
+
+<!-- Sidebar -->
+<aside class="sidebar">
+<h2 class="logo">Incubator</h2>
+
+<nav>
+<a href="dashboard.html" class="active">Dashboard</a>
+<a href="startups.html">All Startups</a>
+<a href="add-startup.html">Add Startup</a>
+</nav>
+
+</aside>
+
+
+<!-- Main Content -->
+<div class="main">
+
+<header class="topbar">
+<h1>Startup Details</h1>
+</header>
+
+
+<section class="content">
+
+<div class="card full-width">
+
+<h2 id="startupName">Startup Name</h2>
+
+<p>
+<strong>Category:</strong>
+<span id="startupCategory"></span>
+</p>
+
+<p>
+<strong>Founder:</strong>
+<span id="startupFounder"></span>
+</p>
+
+<p>
+<strong>Description:</strong>
+</p>
+
+<p id="startupDescription"></p>
+
+<p class="funding">
+<strong>Total Funding:</strong>
+₹<span id="startupFunding">0</span>
+</p>
+
+<hr style="margin:25px 0">
+
+<h3>Invest in this Startup</h3>
+
+<form id="investForm">
+
+<div class="form-group">
+<label>Investor Name</label>
+<input type="text" id="investorName" required>
+</div>
+
+<div class="form-group">
+<label>Investment Amount</label>
+<input type="number" id="investmentAmount" required>
+</div>
+
+<button type="submit">Invest</button>
+
+</form>
+<hr style="margin:25px 0">
+
+<h3>Investment History</h3>
+
+<div id="investmentHistory"></div>
+
+</div>
+
+</section>
+
+</div>
+
+</div>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>

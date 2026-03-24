@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Reports</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<div class="layout">
+
+<aside class="sidebar">
+
+<h2 class="logo">Incubator</h2>
+
+<nav>
+
+<a href="dashboard.html">Dashboard</a>
+
+<a href="startups.html">Startups</a>
+
+<a href="add-startup.html">Add Startup</a>
+
+<a href="investments.html">Investments</a>
+
+<a href="reports.html">Reports</a>
+
+<a href="profile.html">Profile</a>
+
+<a href="settings.html">Settings</a>
+
+<a href="#" onclick="logout()">Logout</a>
+
+</nav>
+
+</aside>
+
+
+<div class="main">
+
+<header class="topbar">
+<h1>Platform Reports</h1>
+</header>
+
+<section class="content">
+
+<div class="card">
+<h3>Total Investments</h3>
+<p id="reportInvestments">0</p>
+</div>
+
+<div class="card">
+<h3>Most Funded Startup</h3>
+<p id="reportTopStartup">None</p>
+</div>
+
+<div class="card">
+<h3>Total Funding</h3>
+<p id="reportFunding">₹0</p>
+</div>
+
+<div class="card">
+<h3>Average Investment</h3>
+<p id="reportAverage">₹0</p>
+</div>
+
+<div class="card full-width">
+
+<h3>Funding by Category</h3>
+
+<div id="reportCategories"></div>
+
+</div>
+
+</section>
+
+</div>
+
+</div>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>

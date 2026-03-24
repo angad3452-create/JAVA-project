@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>User Profile</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<div class="layout">
+
+<!-- SIDEBAR -->
+
+<aside class="sidebar">
+
+<h2 class="logo">Incubator</h2>
+
+<nav>
+
+<a href="dashboard.html">Dashboard</a>
+
+<a href="startups.html">Startups</a>
+
+<a href="add-startup.html">Add Startup</a>
+
+<a href="investments.html">Investments</a>
+
+<a href="reports.html">Reports</a>
+
+<a href="profile.html">Profile</a>
+
+<a href="settings.html">Settings</a>
+
+<a href="#" onclick="logout()">Logout</a>
+
+</nav>
+
+</aside>
+
+
+<!-- MAIN CONTENT -->
+
+<div class="main">
+
+<header class="topbar">
+<h1>User Profile</h1>
+</header>
+
+
+<section class="content">
+
+<div class="card">
+
+<h3>Account Information</h3>
+
+<p><strong>Name:</strong> <span id="profileName"></span></p>
+
+<p><strong>Email:</strong> <span id="profileEmail"></span></p>
+
+<p><strong>Role:</strong> <span id="profileRole"></span></p>
+
+</div>
+
+
+<div class="card">
+
+<h3>Activity Summary</h3>
+
+<p><strong>Startups Created:</strong> <span id="profileStartups">0</span></p>
+
+<p><strong>Total Investments:</strong> <span id="profileInvestments">0</span></p>
+
+</div>
+
+</section>
+
+</div>
+
+</div>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>

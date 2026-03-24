@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Dashboard</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<div class="layout">
+
+<!-- SIDEBAR -->
+
+<aside class="sidebar">
+
+<h2 class="logo">Incubator</h2>
+
+<nav>
+<a href="dashboard.html">Dashboard</a>
+<a href="startups.html">Startups</a>
+<a href="add-startup.html">Add Startup</a>
+<a href="investments.html">Investments</a>
+<a href="reports.html">Reports</a>
+<a href="profile.html">Profile</a>
+<a href="settings.html">Settings</a>
+<a href="#" onclick="logout()">Logout</a>
+</nav>
+
+</aside>
+
+<!-- MAIN CONTENT -->
+
+<div class="main">
+
+<header class="topbar">
+<h1>Dashboard</h1>
+</header>
+
+<section class="content">
+
+<div class="card stat blue">
+<h3>Total Startups</h3>
+<p class="number" id="totalStartups">0</p>
+</div>
+
+<div class="card stat green">
+<h3>Total Funding</h3>
+<p class="number" id="totalFunding">₹0</p>
+</div>
+
+<div class="card stat purple">
+<h3>Top Startup</h3>
+<p class="number" id="topStartup">None</p>
+</div>
+
+<div class="card full-width">
+<h3>Recent Startups</h3>
+
+<table id="recentTable">
+<thead>
+<tr>
+<th>Name</th>
+<th>Category</th>
+<th>Funding</th>
+</tr>
+</thead>
+<tbody></tbody>
+</table>
+</div>
+
+<div class="card full-width">
+<h3>Recent Investment Activity</h3>
+<div id="recentActivity"></div>
+</div>
+
+<div class="card full-width">
+<h3>Funding by Category</h3>
+<div class="category-summary" id="categorySummary"></div>
+</div>
+
+</section>
+
+</div>
+
+</div>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>

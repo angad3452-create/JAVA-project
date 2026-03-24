@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>All Startups</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="layout">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+<h2 class="logo">Incubator</h2>
+
+<nav>
+
+<a href="dashboard.html">Dashboard</a>
+
+<a href="startups.html">Startups</a>
+
+<a href="add-startup.html">Add Startup</a>
+
+<a href="investments.html">Investments</a>
+
+<a href="reports.html">Reports</a>
+
+<a href="profile.html">Profile</a>
+
+<a href="settings.html">Settings</a>
+
+<a href="#" onclick="logout()">Logout</a>
+
+</nav>
+
+</aside>
+    </aside>
+
+    <!-- Main Area -->
+    <div class="main">
+
+        <!-- Top Bar -->
+        <header class="topbar">
+            <h1>All Startups</h1>
+        </header>
+
+        <!-- Content -->
+        <section class="content">
+
+            <div class="card full-width">
+                <h3>All Startups</h3>
+
+<div class="filter-bar">
+<input type="text" id="searchInput" placeholder="Search startup name">
+
+<select id="categoryFilter">
+<option value="All">All Categories</option>
+<option value="Tech">Tech</option>
+<option value="Health">Health</option>
+<option value="Education">Education</option>
+</select>
+</div>
+
+<div class="startup-grid" id="startupGrid"></div>
+
+
+                </div>
+            </div>
+
+        </section>
+
+    </div>
+
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
